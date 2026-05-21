@@ -1,0 +1,5 @@
+ChatClient--Template/AI used to communicate with AI models
+ ---Fluent and readable
+ ---spring integration
+----model agnostic--- support many models with same code
+
